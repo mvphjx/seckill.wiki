@@ -1,4 +1,4 @@
-# Header 1简单的电商秒杀web应用
+# 简单的电商秒杀web应用
 ***
 
     -Maven4.0.0
@@ -13,7 +13,7 @@
 列表页面 改为
 vue.js 2.4.2 + vue-strap.js 1.1.37+bootstrap.css 架构
 
-# Header 3专业名词解释
+# 专业名词解释
     -QPS（TPS）：每秒钟request/事务 数量
     -并发数： 系统同时处理的request/事务数
     -响应时间：  一般取平均响应时间
